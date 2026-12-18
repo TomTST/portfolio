@@ -69,7 +69,7 @@ export const freeScreen = {
   },
   tech: ["Swift", "SwiftUI", "AppKit", "macOS 15"],
   links: {
-    github: "https://github.com/Sneyko/free-screen",
+    github: "https://github.com/TomTST/free-screen",
   },
 } satisfies Project;
 
@@ -94,7 +94,7 @@ export const projects: Project[] = [
     tech: ["HTML", "CSS", "JavaScript", "GSAP", "Vite"],
     links: {
       live: "https://signal-perdu.vercel.app",
-      github: "https://github.com/Sneyko/webdoc",
+      github: "https://github.com/TomTST/webdoc",
     },
   },
   {
@@ -115,7 +115,7 @@ export const projects: Project[] = [
     },
     tech: ["React", "Vite", "Framer Motion"],
     links: {
-      github: "https://github.com/Sneyko/village-numerique-resistant",
+      github: "https://github.com/TomTST/village-numerique-resistant",
     },
   },
   {
@@ -132,7 +132,7 @@ export const projects: Project[] = [
     },
     tech: ["HTML", "Tailwind CSS"],
     links: {
-      github: "https://github.com/Sneyko/sae-s2-06-maquette-concours",
+      github: "https://github.com/TomTST/sae-s2-06-maquette-concours",
     },
   },
   {
@@ -149,7 +149,7 @@ export const projects: Project[] = [
     },
     tech: ["HTML", "CSS", "JavaScript"],
     links: {
-      github: "https://github.com/Sneyko/sae-s2-05-congres-sif-2026",
+      github: "https://github.com/TomTST/sae-s2-05-congres-sif-2026",
     },
   },
   {
@@ -166,7 +166,7 @@ export const projects: Project[] = [
     },
     tech: ["HTML", "CSS"],
     links: {
-      github: "https://github.com/Sneyko/sae-s1-02-site-but",
+      github: "https://github.com/TomTST/sae-s1-02-site-but",
     },
   },
   {
@@ -183,7 +183,7 @@ export const projects: Project[] = [
     },
     tech: ["Java", "Maven", "SQL"],
     links: {
-      github: "https://github.com/Sneyko/S2.01",
+      github: "https://github.com/TomTST/S2.01",
     },
   },
   {
@@ -200,7 +200,7 @@ export const projects: Project[] = [
     },
     tech: ["C", "GCC", "Make"],
     links: {
-      github: "https://github.com/Sneyko/analyse-trames-gps",
+      github: "https://github.com/TomTST/analyse-trames-gps",
     },
   },
   {
@@ -217,7 +217,7 @@ export const projects: Project[] = [
     },
     tech: ["Kotlin", "Gradle", "JUnit"],
     links: {
-      github: "https://github.com/Sneyko/sae-s1-01-analyse-textes",
+      github: "https://github.com/TomTST/sae-s1-01-analyse-textes",
     },
   },
 ];
